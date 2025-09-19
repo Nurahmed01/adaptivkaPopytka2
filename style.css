@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.archivo-black-regular {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+body{
+    background: url(./images/bg-desktop.svg), blueviolet;
+}
+.img1, .img2{
+    margin-left: 75px;
+}
+.img2{
+    width: 520px;
+}
+.img1{
+    margin-top: 30px;
+}
+.main{
+    display: flex;
+    margin-top: 50px;
+    gap: 100px;
+}
+h1{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    margin-bottom: 30px;
+}
+p{
+    font-family: "Nunito Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100,
+    "YTLC" 500;
+    color: white;
+    margin-bottom: 30px;
+}
+.button1{
+    width: 125px;
+    height: 40px;
+    border-radius: 50px;
+    border: 1px solid transparent;
+}
+.block{
+    margin-top: 30px;
+}
+.img3{
+    width: 48px;
+    height: 48px;
+}
+footer{
+    display: flex;
+    gap: 10px;
+    padding-left: 80%;
+    margin-top: 30px;
+}
+@media (max-width: 480px){
+    body {
+        background: url("./images/bg-mobile.svg") no-repeat, blueviolet;
+        background-size: cover;
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+    }
+    .img1{
+        width: 160px;
+        margin-left: 10px;
+    }
+    .img2{
+        width: 360px;
+        margin-left: 10px;
+    }
+    .main{
+        display: block;
+        text-align: center;
+    }
+    h1{
+        font-size: 30px;
+    }
+    .img3{
+        width: 24px;
+        height: 24px;
+    }
+    p{
+        font-size: 12px
+    }
+    footer{
+        display: flex;
+        margin-top: 10px;
+        padding-left: 50%;
+    }
+}
